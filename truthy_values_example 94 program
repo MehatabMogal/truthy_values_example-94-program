@@ -1,0 +1,4 @@
+x = "python" 
+y = 222804
+print(bool(x)) 
+print(bool(y))
